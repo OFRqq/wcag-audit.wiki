@@ -1,7 +1,7 @@
 # Amazon
-Amazon.com is een commercieel internationaal bedrijf waar goederen op worden verkocht overal op de wereld.
+[Amazon](https://www.amazon.nl/) is een commercieel internationaal bedrijf waar goederen op worden verkocht overal op de wereld.
 
-## De Lighthouse test
+## 1 De Lighthouse test
 Bij deze test kijk ik hoe toegankelijk de website is. 
 
 ![image](https://github.com/user-attachments/assets/4cdcb6a9-cc4b-40d9-bc13-310f29cb7f10)
@@ -47,3 +47,15 @@ Afbeeldingen hebben elementen met [alt]-attributen die overbodige tekst hebben. 
 ![image](https://github.com/user-attachments/assets/bc6ea1ad-371b-48ca-949c-1637dc51bf0e)
 
 De alt weg te laten of aan te passen lost dit probleem op, en zorg ervoor dat er geen verwarring ontstaat.
+
+## 2 De Handmatige tests
+Lighthouse is een geautomatiserde test, die veel voorkomende toegankelijkheidsproblemen kan testen. Echter, een geautomatiseerde test is nooit voldoende om een website goed op toegankelijkheid te testen. Hiervoor moet ik nog een aantal handmatige tests uitvoeren en beoordelen.
+
+* Er is geen skiplink, een link die links boven komt zodat je gelijk naar de belangrijkste inhoud van de pagina gaat.
+
+* tab indicator werkt goed van links naar rechts van onder naar boven, en zijn er weinig met een tabindex van -1.
+
+* screenreader niet uitgestest, wel gelezen dat dit mogelijk is [hier](https://www.amazon.nl/-/en/gp/help/customer/display.html?nodeId=GUUVBZ8WGVFP8R8X&ref_=nav_foot_accessibility).
+
+* Via de aXe extension gecheckt op laag contrast, niks gevonden.
+![image](https://github.com/user-attachments/assets/7976e633-7012-40c5-a35b-c62ce162a127)
