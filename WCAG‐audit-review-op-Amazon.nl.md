@@ -53,9 +53,10 @@ Lighthouse is een geautomatiserde test, die veel voorkomende toegankelijkheidspr
 
 * Er is geen skiplink, een link die links boven komt zodat je gelijk naar de belangrijkste inhoud van de pagina gaat.
 
-* tab indicator werkt goed van links naar rechts van onder naar boven, en zijn er weinig met een tabindex van -1.
+* tab indicator werkt goed van links naar rechts van boven naar onder, en zijn er weinig met een tabindex van -1.
 
-* screenreader niet uitgestest, wel gelezen dat dit mogelijk is [hier](https://www.amazon.nl/-/en/gp/help/customer/display.html?nodeId=GUUVBZ8WGVFP8R8X&ref_=nav_foot_accessibility).
+* screenreader niet uitgestest, wel gelezen dat dit mogelijk is op amazon, klik [hier](https://www.amazon.nl/-/en/gp/help/customer/display.html?nodeId=GUUVBZ8WGVFP8R8X&ref_=nav_foot_accessibility).
 
-* Via de aXe extension gecheckt op laag contrast, niks gevonden.
+* Via de aXe extension gecheckt op laag contrast. 
 ![image](https://github.com/user-attachments/assets/7976e633-7012-40c5-a35b-c62ce162a127)
+Zoals je ziet is er niks gevonden.
