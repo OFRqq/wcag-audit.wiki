@@ -58,5 +58,5 @@ Lighthouse is een geautomatiserde test, die veel voorkomende toegankelijkheidspr
 * screenreader niet uitgestest, wel gelezen dat dit mogelijk is op amazon, klik [hier](https://www.amazon.nl/-/en/gp/help/customer/display.html?nodeId=GUUVBZ8WGVFP8R8X&ref_=nav_foot_accessibility).
 
 * Via de aXe extension gecheckt op laag contrast. 
-![image](https://github.com/user-attachments/assets/7976e633-7012-40c5-a35b-c62ce162a127)
-Zoals je ziet is er niks gevonden.
+![image](https://github.com/user-attachments/assets/4a65e607-d7e4-4f2d-aa22-b393da1b0fdc)
+Zoals je ziet is er maar 1 probleem, namelijk de link, dit zagen we ook al in De Lighthouse test.
