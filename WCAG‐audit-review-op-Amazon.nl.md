@@ -51,7 +51,7 @@ De alt weg te laten of aan te passen lost dit probleem op, en zorg ervoor dat er
 ## 2 De Handmatige tests
 Lighthouse is een geautomatiserde test, die veel voorkomende toegankelijkheidsproblemen kan testen. Echter, een geautomatiseerde test is nooit voldoende om een website goed op toegankelijkheid te testen. Hiervoor moet ik nog een aantal handmatige tests uitvoeren en beoordelen.
 
-* Er is geen skiplink, een link die links boven komt zodat je gelijk naar de belangrijkste inhoud van de pagina gaat.
+* Er is een skiplink, een link die links boven komt zodat je gelijk naar de belangrijkste inhoud van de pagina gaat.
 
 * tab indicator werkt goed van links naar rechts van boven naar onder, en zijn er weinig met een tabindex van -1.
 
