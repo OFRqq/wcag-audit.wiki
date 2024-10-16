@@ -59,4 +59,5 @@ Lighthouse is een geautomatiserde test, die veel voorkomende toegankelijkheidspr
 
 * Via de aXe extension gecheckt op laag contrast. 
 ![image](https://github.com/user-attachments/assets/4a65e607-d7e4-4f2d-aa22-b393da1b0fdc)
+
 Zoals je ziet is er maar 1 probleem, namelijk de link, dit zagen we ook al in De Lighthouse test.
